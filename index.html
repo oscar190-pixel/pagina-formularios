@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de la Persona Usuaria</title>
+    <link rel="stylesheet" href="Reto3.css">
+</head>
+<body class="bg-gradiente">
+
+    <div class="decoracion-circulo decoracion-circulo--uno"></div>
+    <div class="decoracion-circulo decoracion-circulo--dos"></div>
+
+    <div class="contenedor">
+        <header class="encabezado">
+            <span class="badge">Nuevo usuario</span>
+            <h1 class="titulo">Registro de la persona usuaria</h1>
+            <p class="subtitulo">
+                Completa tu información para crear tu nueva cuenta.
+            </p>
+        </header>
+
+        <form class="formulario">
+            <div class="fila-doble">
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Escribe tu nombre">
+                </div>
+
+                <div class="campo">
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" placeholder="Escribe tu apellido">
+                </div>
+            </div>
+
+            <div class="campo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" placeholder="matricula@uveg.com">
+            </div>
+
+            <div class="campo">
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" placeholder="Ingresa tu contraseña">
+            </div>
+
+            <div class="campo">
+                <label for="descripcion">Descripción personal</label>
+                <textarea id="descripcion" rows="4" placeholder="Cuenta algo sobre ti..."></textarea>
+            </div>
+
+            <fieldset class="campo campo-intereses">
+                <legend>Intereses principales</legend>
+
+                <div class="intereses-grid">
+                    <label class="chip-interes">
+                        <input type="checkbox" value="Desarrollo móvil">
+                        <span>Desarrollo móvil</span>
+                    </label>
+
+                    <label class="chip-interes">
+                        <input type="checkbox" value="Inteligencia artificial">
+                        <span>Inteligencia artificial</span>
+                    </label>
+
+                    <label class="chip-interes">
+                        <input type="checkbox" value="Diseño UX/UI">
+                        <span>Diseño UX/UI</span>
+                    </label>
+
+                    <label class="chip-interes">
+                        <input type="checkbox" value="Videojuegos">
+                        <span>Videojuegos</span>
+                    </label>
+
+                    <label class="chip-interes">
+                        <input type="checkbox" value="Emprendimiento digital">
+                        <span>Emprendimiento digital</span>
+                    </label>
+
+                    <label class="chip-interes">
+                        <input type="checkbox" value="Contenido educativo">
+                        <span>Contenido educativo</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <!-- BOTÓN SUBMIT VISUALMENTE DESTACADO -->
+            <button type="submit" class="boton-principal">
+                Registrarse
+            </button>
+
+        </form>
+    </div>
+
+</body>
+</html>
